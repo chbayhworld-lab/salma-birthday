@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#8d1235">
+<title>إلى سلمى، من ياسين ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap');
+:root{--pink:#f8cbd5;--deep:#75122e;--red:#a5163e;--gold:#d9ae62;--cream:#fff5ed}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff8f3;font-family:'Cairo',sans-serif;background:radial-gradient(circle at 50% 12%,#9e3153 0,#541027 42%,#210915 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#ffe4b5 1px,transparent 1px);background-size:34px 34px}
+main{width:min(100%,560px);min-height:100vh;margin:auto;padding:30px 20px 50px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+.kicker{color:#f4d69e;letter-spacing:2px;font-size:12px;margin-bottom:10px}
+h1{font-family:'Amiri',serif;font-size:clamp(38px,10vw,58px);line-height:1.2;margin:0;color:#ffe6e8;text-shadow:0 4px 24px #ffb4c855}
+.subtitle{font-size:14px;color:#f5d9dc;margin:12px 0 25px}
+.card{width:100%;border:1px solid #e7c17b88;background:linear-gradient(145deg,#ffffff12,#ffffff05);backdrop-filter:blur(8px);border-radius:28px;padding:25px 18px;box-shadow:0 22px 70px #12030c88}
+.envelope-wrap{height:220px;display:grid;place-items:center;perspective:900px}
+.envelope{position:relative;width:min(290px,80vw);height:170px;background:linear-gradient(145deg,#d92e59,#850d32);border-radius:8px;box-shadow:0 18px 35px #18030b88;cursor:pointer;transform-style:preserve-3d;transition:transform .8s}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#650b27 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#f05b7a 50%,transparent 51%);opacity:.9}
+.flap{position:absolute;inset:0 0 auto;height:100px;background:linear-gradient(145deg,#ed5474,#a00f39);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3;filter:drop-shadow(0 5px 4px #4c061c66)}
+.seal{position:absolute;z-index:4;left:50%;top:55%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#ffe0df,#d86a7b 65%,#8e1739);border:2px solid #f7c7c5;box-shadow:0 0 0 5px #ffffff20;font-size:27px}
+.letter{position:absolute;left:9%;right:9%;bottom:8px;height:125px;background:#fff0e9;color:#7c1836;border-radius:5px;display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:22px;transition:transform .8s;z-index:1}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .letter{transform:translateY(-90px);z-index:2}
+.open .seal{opacity:0;transition:.3s}
+.hint{font-size:13px;color:#f7d9d8;margin-top:4px}
+button{font-family:inherit;border:0;cursor:pointer}
+.gold-btn{margin-top:18px;border-radius:999px;padding:13px 24px;color:#541027;font-weight:800;background:linear-gradient(110deg,#f7dfaa,#c89a4e);box-shadow:0 8px 25px #08010855;transition:.2s}
+.gold-btn:active{transform:scale(.97)}
+.hidden{display:none!important}
+.reveal{animation:rise 1s both}
+@keyframes rise{from{opacity:0;transform:translateY(25px) scale(.96)}to{opacity:1;transform:none}}
+.bouquet{font-size:clamp(38px,11vw,60px);line-height:1.25;filter:drop-shadow(0 7px 9px #16020b88);margin:14px 0}
+.gold-line{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto}
+.message{font-family:'Amiri',serif;font-size:23px;line-height:1.9;color:#fff1e7;margin:10px 0}
+.signature{color:#f3d08c;font-family:'Amiri',serif;font-size:25px;margin-top:12px}
+.music{margin-top:20px;padding:15px;border-radius:18px;background:#2d0a1b88;border:1px solid #d9ae6255}
+.music p{font-size:12px;color:#f6d9dc;margin:0 0 10px}
+iframe{width:100%;height:90px;border:0;border-radius:12px;margin-top:12px}
+.floating{position:fixed;bottom:-40px;pointer-events:none;animation:floatUp linear forwards;z-index:5;opacity:.8}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+footer{font-size:10px;color:#e8c9cc;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">حكاية صغيرة صُنعت بحب</div>
+  <h1>إلى سلمى،<br>من ياسين ❤️</h1>
+  <p class="subtitle">في يومك الجميل… عندي لكِ شيء صغير، لكنه مليء بالمحبة.</p>
+
+  <section class="card" id="intro">
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="افتحي الظرف">
+        <div class="flap"></div><div class="letter">إلى صاحبة القلب الجميل</div><div class="seal">♥</div>
+      </div>
+    </div>
+    <div class="hint">المسي الظرف ليفتح لكِ رسالتي</div>
+    <button class="gold-btn" id="openBtn">افتحي رسالتكِ ✨</button>
+  </section>
+
+  <section class="card hidden" id="gift">
+    <div class="kicker">مفاجأة صغيرة لقلب كبير</div>
+    <div class="bouquet">💐🌹🌷<br>🌸🌹🌸</div>
+    <h1 style="font-size:38px">عيد ميلاد سعيد يا سلمى</h1>
+    <div class="gold-line"></div>
+    <p class="message">
+      يا سلمى،<br>
+      أتمنى أن تكون أيامكِ القادمة لطيفة كقلبكِ،<br>
+      وأن تظل ضحكتكِ حاضرة مهما ازدحم العالم.<br>
+      أتمنى لكِ فرحاً يشبهكِ، وأحلاماً تجد طريقها إليكِ،<br>
+      وأياماً تشعرين فيها كم أنكِ غالية.
+    </p>
+    <p class="message" style="font-size:21px">
+      شكراً لأنكِ أنتِ… بكل تفاصيلكِ الصغيرة التي أحبها.<br>
+      وجودكِ في حياتي هدية لا أحتاج إلى مناسبة كي أحتفل بها.
+    </p>
+    <div class="gold-line"></div>
+    <div class="signature">بكل الحب، ياسين ❤️</div>
+    <div class="music">
+      <p>وهذه الأغنية… أهديها إليكِ 🎶</p>
+      <button class="gold-btn" id="musicBtn">شغّلي «تملي معاك» – عمرو دياب</button>
+      <div id="player" class="hidden"></div>
+      <p style="margin-top:10px">يمكنكِ إيقاف الموسيقى من مشغّل الفيديو.</p>
+    </div>
+    <button class="gold-btn" id="againBtn">أعيدي فتح الهدية 🌹</button>
+  </section>
+  <footer>صُنعت خصيصاً لسلمى • من ياسين، بكل محبة</footer>
+</main>
+<script>
+const envelope=document.getElementById('envelope'), intro=document.getElementById('intro'), gift=document.getElementById('gift');
+let opened=false;
+function openGift(){
+ if(opened)return; opened=true; envelope.classList.add('open');
+ setTimeout(()=>{intro.classList.add('hidden');gift.classList.remove('hidden');gift.classList.add('reveal');flowers();},850);
+}
+envelope.addEventListener('click',openGift);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}});
+document.getElementById('openBtn').addEventListener('click',openGift);
+function flowers(){
+ const symbols=['🌸','💗','🌹','✨','🌷'];
+ for(let i=0;i<22;i++){const el=document.createElement('span');el.className='floating';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.animationDuration=(5+Math.random()*6)+'s';el.style.fontSize=(15+Math.random()*18)+'px';document.body.appendChild(el);setTimeout(()=>el.remove(),12000);}
+}
+document.getElementById('musicBtn').addEventListener('click',()=>{
+ const p=document.getElementById('player');
+ p.classList.remove('hidden');
+ p.innerHTML='<iframe title="تملي معاك - عمرو دياب" src="https://www.youtube-nocookie.com/embed/EgmXTmj62ic?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+ document.getElementById('musicBtn').textContent='الأغنية تعمل الآن 🎵';
+});
+document.getElementById('againBtn').addEventListener('click',()=>{gift.classList.add('hidden');intro.classList.remove('hidden');envelope.classList.remove('open');opened=false;document.getElementById('player').innerHTML='';document.getElementById('player').classList.add('hidden');document.getElementById('musicBtn').textContent='شغّلي «تملي معاك» – عمرو دياب';window.scrollTo({top:0,behavior:'smooth'});});
+</script>
+</body>
+</html>
